@@ -20,7 +20,7 @@
         "filament/filament": "^4.0|^5.0",
         "spatie/laravel-backup": "^9.0|^10.0",
         "spatie/laravel-package-tools": "^1.9",
-        "wnx/laravel-backup-restore": "^1.9"
+        "wnx/laravel-backup-restore": "^2.1.1"
     },
     "require-dev": {
         "larastan/larastan": "^3.0",
